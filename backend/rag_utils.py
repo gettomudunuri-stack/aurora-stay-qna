@@ -16,7 +16,7 @@ def retrieve(query: str, k: int = 2,vectorstore=None) -> list[str]:
 def generate(query, retrieved_chunks,model) -> str:
 
     prompt = f"""
-    You are an AI assistant answering questions about medical insurance policies.
+    You are an AI assistant answering questions about AuroraStay Hotels guest policies (booking terms, room and property information, refunds and charges, guest conduct and accessibility). You support hotel staff who answer guest queries.
 
     User Query:
     {query}
